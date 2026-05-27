@@ -1,9 +1,5 @@
 # Extras
 
-Larger files used by collaborators but not strictly needed to reproduce the
-paper's figures and tables. **Not** mirrored to the anonymous reviewer
-branch.
-
 ## `items_master.jsonl.gz`
 
 Master per-item record on the EvoLM 4B / PolyPythias 410M panels.
@@ -33,7 +29,7 @@ slopes under a different specification), use this file.
 
 ## `item_welfare_scores_no_breadth.jsonl`
 
-Per-item welfare under the **no-breadth** aggregation, single judge (Claude
+Per-item welfare, single judge (Claude
 Opus 4.5). 317 rows. Each row is one OLMES item with:
 
 | Field | Description |
