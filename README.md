@@ -1,7 +1,7 @@
 # incentive-aware-audit
 
 Code and per-item data for my final course project — an incentive-aware
-audit of benchmark items along welfare, cost, and noise.
+audit of benchmark items along welfare alignment, improvability, and variance.
 
 ## Reproduce
 
